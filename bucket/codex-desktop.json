@@ -1,16 +1,16 @@
 {
-    "version": "26.1212.2500.0",
+    "version": "26.1212.5555.0",
     "description": "Official ChatGPT desktop app with Codex, unpacked from the Store-signed MSIX without AppX registration.",
     "homepage": "https://learn.chatgpt.com/docs/windows/windows-app",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://persistent.oaistatic.com/codex-app-prod/releases/26.1212.2500.0/ChatGPT-x64.msix#/ChatGPT-x64.zip",
-            "hash": "acf98c4b5fa75cecbb9ff401aaba4aa614f68a4e3051180e232f4e411c91e198"
+            "url": "https://persistent.oaistatic.com/codex-app-prod/releases/26.1212.5555.0/ChatGPT-x64.msix#/ChatGPT-x64.zip",
+            "hash": "f853968f4fcf54fe6cc72d693ca633fe8094de921d8fea47cff51d6234b31cce"
         },
         "arm64": {
-            "url": "https://persistent.oaistatic.com/codex-app-prod/releases/26.1212.2500.0/ChatGPT-arm64.msix#/ChatGPT-arm64.zip",
-            "hash": "cba972139a60d4e0bfc414ce357f2fedadd300ed8d0459cce3ec94d4458c1f09"
+            "url": "https://persistent.oaistatic.com/codex-app-prod/releases/26.1212.5555.0/ChatGPT-arm64.msix#/ChatGPT-arm64.zip",
+            "hash": "031652a537146a35e34e1ed015ed30c626cfd1afb86211fb2ed8ce8bd4b265d4"
         }
     },
     "pre_install": [
