@@ -21,5 +21,6 @@ scoop install garden/<app_name>
 | [jk](https://github.com/Elypha/jk) | Transparent CLI alias runner - a small, no-magic alternative to just/make. |
 | [ncmdump](https://github.com/taurusxin/ncmdump) | Converts NetEase Cloud Music NCM files to MP3 or FLAC. |
 | [QuickSwitch](https://github.com/JoyHak/QuickSwitch) | Quickly switch file dialogs to folders open in your file manager or saved as favourites. |
+| [Sculta](https://github.com/wrong-nebula/sculta) | Headless 3D modelling engine for AI agents with a command-line interface and MCP server. |
 | [Winter](https://github.com/Elypha/Winter) | Displays live network and system telemetry in the Windows taskbar. |
 | [Zipliner Client](https://github.com/ZipField/zipliner-client) | Live coordinates and zipline data collection for Arknights: Endfield. |

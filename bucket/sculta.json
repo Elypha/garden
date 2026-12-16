@@ -1,0 +1,29 @@
+{
+    "version": "0.4.7",
+    "description": "Headless 3D modelling engine for AI agents with a command-line interface and MCP server.",
+    "homepage": "https://github.com/wrong-nebula/sculta",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/wrong-nebula/sculta/releases/download/v0.4.7/sculta-windows-x86_64.zip",
+            "hash": "e3219806d314595138a8cba5ab9cbee6c8dc3f2d212ceaa5bbff75808eb30eea"
+        }
+    },
+    "bin": [
+        "sculta.exe",
+        "sculta-mcp.exe"
+    ],
+    "checkver": {
+        "github": "https://github.com/wrong-nebula/sculta"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/wrong-nebula/sculta/releases/download/v$version/sculta-windows-x86_64.zip",
+                "hash": {
+                    "url": "$baseurl/$basenameNoExt.sha256"
+                }
+            }
+        }
+    }
+}
